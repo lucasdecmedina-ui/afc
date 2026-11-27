@@ -20,8 +20,8 @@ As imagens originais ainda não foram incluídas porque o ambiente de criação 
 | `assets/muay-thai.png` | Treino com aparadores |
 | `assets/jiu-jitsu.png` | Alunas treinando Jiu-jítsu |
 | `assets/treino-feminino.png` | Aluna treinando joelhada |
-| `assets/identidade.png` | Arte de referência usada apenas para recortar a marca com CSS |
+| `assets/logo.png` | Logo oficial amarela sobre fundo preto, enviada separadamente |
 
-O fallback atual de imagens depende da sessão autenticada do proprietário no ChatGPT. Ele não é uma solução de hospedagem pública. Antes da publicação, adicione os arquivos locais e remova o fallback autenticado. A imagem `identidade.png` é recortada pelo layout para mostrar apenas a logo, sem exibir o banner completo.
+O fallback atual de imagens depende da sessão autenticada do proprietário no ChatGPT. Ele não é uma solução de hospedagem pública. Antes da publicação, adicione os arquivos locais e remova o fallback autenticado. Use a imagem original da logo como `assets/logo.png`; o layout ajusta as margens da imagem no cabeçalho e no rodapé. Nenhum banner é necessário.
 
 A sintaxe JavaScript, os identificadores e os links internos foram verificados. A verificação visual em navegador está pendente.
