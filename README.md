@@ -1,27 +1,9 @@
 # AFC — Americana Fight Combat
 
-Site institucional estático em HTML, CSS e JavaScript. A entrada do site é `index.html`, na raiz do repositório; não há dependências de build.
+Site institucional estático em HTML, CSS e JavaScript. Abra `index.html` ou hospede a raiz do repositório em um serviço de sites estáticos. Não há etapa de build.
 
-## Recursos
+As cinco fotos reais e a logo oficial estão em `assets/`. As fotos usam WebP de alta qualidade, sem redução de dimensões. A logo permanece em PNG. O site carrega esses arquivos diretamente, sem depender dos anexos ou da autenticação do ChatGPT.
 
-- Layout responsivo, navegação para celular e animações com suporte a movimento reduzido.
-- Seções sobre a academia, modalidades, participação feminina, consulta de horários, planos, perguntas frequentes e localização.
-- WhatsApp com mensagens por modalidade, Instagram e Google Maps.
-- A promoção de novembro de 2026 deixa de exibir o preço a partir de dezembro.
+Inclui navegação responsiva, animações com suporte a movimento reduzido, seleção de modalidade, links de WhatsApp personalizados, Instagram e Google Maps. O preço promocional de novembro de 2026 deixa de ser exibido em dezembro.
 
-## Pendência antes de publicar
-
-As imagens originais ainda não foram incluídas porque o ambiente de criação bloqueou o download. Os caminhos esperados são:
-
-| Arquivo | Conteúdo |
-| --- | --- |
-| `assets/boxe.png` | Aluno treinando boxe |
-| `assets/equipe.png` | Turma reunida no tatame |
-| `assets/muay-thai.png` | Treino com aparadores |
-| `assets/jiu-jitsu.png` | Alunas treinando Jiu-jítsu |
-| `assets/treino-feminino.png` | Aluna treinando joelhada |
-| `assets/logo.png` | Logo oficial amarela sobre fundo preto, enviada separadamente |
-
-O fallback atual de imagens depende da sessão autenticada do proprietário no ChatGPT. Ele não é uma solução de hospedagem pública. Antes da publicação, adicione os arquivos locais e remova o fallback autenticado. Use a imagem original da logo como `assets/logo.png`; o layout ajusta as margens da imagem no cabeçalho e no rodapé. Nenhum banner é necessário.
-
-A sintaxe JavaScript, os identificadores e os links internos foram verificados. A verificação visual em navegador está pendente.
+Verificação: sintaxe JavaScript, imagens, dimensões, caminhos de arquivos e links internos. Revisão visual em navegador não realizada neste ambiente.
